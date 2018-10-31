@@ -2,6 +2,7 @@
 
 Đôi khi các bạn chụp được 1 tấm ảnh chân dung mẫu tươi cười khá đẹp nhưng ngặt 1 niềm là răng mẫu lại bị ám vàng không được cái gọi là “trắng bóng như ngọc”, xoá đi thì tiếc còn để lại thì không dám dùng, làm sao đây? … từ giờ các bạn sẽ khôngcòn phải lo việc nhỏ này nữa … Tut sau đây sẽ chia sẽ cách tẩy trắng răng như ý để các bạn có thể yên tâm sở hữu những bức chân dung tuyệt đẹp! Chúng ta hãy bắt đầu nào
 Ảnh so sánh trước và sau khi xử lý
+TẢI NGAY PHOTOSHOP TẠI>>> https://taive.pro/phan-mem-thu-thuat/do-hoa/download-photoshop-cc
 
 <img alt="TutLamtrangrang01 Tẩy trắng răng ảnh chân dung bằng Photoshop" class="aligncenter" src="http://i854.photobucket.com/albums/ab109/duy-my5/TutLamtrangrang01.jpg" style="border: 0pt none;" title="Tẩy trắng răng ảnh chân dung bằng Photoshop" width="600" height="360" border="0">
 Các bước thực hiện:
